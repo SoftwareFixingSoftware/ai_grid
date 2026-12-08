@@ -1,0 +1,23 @@
+{
+  "lot_size": 1,
+  "grid_levels_per_side": 6,
+  "grid_step_pips": 50,
+  "max_hold_bars": 48,
+  "paused": false,
+  "floor_first_trigger": 10.0,
+  "floor_first_floor": 5.0,
+  "floor_step": 2.0,
+  "floor_min_exit": 1.0,
+  "equalize_exit_usd": 2.0,
+  "equalize_min_net": 0.005,
+  "soft_timer_bars": 4,
+  "hard_timer_bars": 12,
+  "timer_start_target": 10.0,
+  "timer_min_target": 3.0,
+  "min_hold_bars": 2,
+  "emergency_basket_loss": 9000.0,
+  "emergency_dd": -0.15,
+  "emergency_positions": 6,
+  "hedge_gate_pnl": -999.0,
+  "max_hedges_per_cycle": 3
+}
